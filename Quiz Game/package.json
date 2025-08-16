@@ -1,0 +1,14 @@
+{
+  "name": "quiz-game",
+  "version": "1.0.0",
+  "description": "A simple quiz game built in Electron with English and Arabic support",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^30.5.1"
+  }
+}
